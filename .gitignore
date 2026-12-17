@@ -1,0 +1,4 @@
+
+backend/
+*.sh
+.env.local
